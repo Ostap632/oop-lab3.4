@@ -1,0 +1,3 @@
+﻿  pch.cpp
+  UnitTest3.4.cpp
+C:\Users\ryfer\University\CIC++\PR1\2-й семестр\labs3\lab3.4\UnitTest3.4\UnitTest3.4.cpp(29,1): error C1010: unexpected end of file while looking for precompiled header. Did you forget to add '#include "pch.h"' to your source?

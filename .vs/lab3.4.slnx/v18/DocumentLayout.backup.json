@@ -1,0 +1,159 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ryfer\\University\\CIC\u002B\u002B\\PR1\\2-\u0439 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\labs3\\lab3.4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2BDC4BB8-894D-6CB6-597D-FA90245A54A5}|..\\UnitTest3.4\\UnitTest3.4.vcxproj|C:\\Users\\ryfer\\University\\CIC\u002B\u002B\\PR1\\2-\u0439 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\labs3\\UnitTest3.4\\UnitTest3.4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D882C32B-8F4B-4821-AB3A-2742EF3B37E9}|lab3.4.vcxproj|C:\\Users\\ryfer\\University\\CIC\u002B\u002B\\PR1\\2-\u0439 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\labs3\\lab3.4\\main3.4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D882C32B-8F4B-4821-AB3A-2742EF3B37E9}|lab3.4.vcxproj|solutionrelative:main3.4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D882C32B-8F4B-4821-AB3A-2742EF3B37E9}|lab3.4.vcxproj|C:\\Users\\ryfer\\University\\CIC\u002B\u002B\\PR1\\2-\u0439 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\labs3\\lab3.4\\symstring3.4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D882C32B-8F4B-4821-AB3A-2742EF3B37E9}|lab3.4.vcxproj|solutionrelative:symstring3.4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D882C32B-8F4B-4821-AB3A-2742EF3B37E9}|lab3.4.vcxproj|C:\\Users\\ryfer\\University\\CIC\u002B\u002B\\PR1\\2-\u0439 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\labs3\\lab3.4\\octstring3.4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D882C32B-8F4B-4821-AB3A-2742EF3B37E9}|lab3.4.vcxproj|solutionrelative:octstring3.4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D882C32B-8F4B-4821-AB3A-2742EF3B37E9}|lab3.4.vcxproj|C:\\Users\\ryfer\\University\\CIC\u002B\u002B\\PR1\\2-\u0439 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\labs3\\lab3.4\\factory3.4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D882C32B-8F4B-4821-AB3A-2742EF3B37E9}|lab3.4.vcxproj|solutionrelative:factory3.4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D882C32B-8F4B-4821-AB3A-2742EF3B37E9}|lab3.4.vcxproj|C:\\Users\\ryfer\\University\\CIC\u002B\u002B\\PR1\\2-\u0439 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\labs3\\lab3.4\\octstring3.4.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D882C32B-8F4B-4821-AB3A-2742EF3B37E9}|lab3.4.vcxproj|solutionrelative:octstring3.4.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D882C32B-8F4B-4821-AB3A-2742EF3B37E9}|lab3.4.vcxproj|C:\\Users\\ryfer\\University\\CIC\u002B\u002B\\PR1\\2-\u0439 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\labs3\\lab3.4\\factory3.4.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D882C32B-8F4B-4821-AB3A-2742EF3B37E9}|lab3.4.vcxproj|solutionrelative:factory3.4.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D882C32B-8F4B-4821-AB3A-2742EF3B37E9}|lab3.4.vcxproj|C:\\Users\\ryfer\\University\\CIC\u002B\u002B\\PR1\\2-\u0439 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\labs3\\lab3.4\\symstring3.4.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D882C32B-8F4B-4821-AB3A-2742EF3B37E9}|lab3.4.vcxproj|solutionrelative:symstring3.4.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest3.4.cpp",
+              "DocumentMoniker": "C:\\Users\\ryfer\\University\\CIC\u002B\u002B\\PR1\\2-\u0439 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\labs3\\UnitTest3.4\\UnitTest3.4.cpp",
+              "RelativeDocumentMoniker": "..\\UnitTest3.4\\UnitTest3.4.cpp",
+              "ToolTip": "C:\\Users\\ryfer\\University\\CIC\u002B\u002B\\PR1\\2-\u0439 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\labs3\\UnitTest3.4\\UnitTest3.4.cpp",
+              "RelativeToolTip": "..\\UnitTest3.4\\UnitTest3.4.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-07T02:51:15.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "symstring3.4.h",
+              "DocumentMoniker": "C:\\Users\\ryfer\\University\\CIC\u002B\u002B\\PR1\\2-\u0439 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\labs3\\lab3.4\\symstring3.4.h",
+              "RelativeDocumentMoniker": "symstring3.4.h",
+              "ToolTip": "C:\\Users\\ryfer\\University\\CIC\u002B\u002B\\PR1\\2-\u0439 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\labs3\\lab3.4\\symstring3.4.h",
+              "RelativeToolTip": "symstring3.4.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-07T01:46:35.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "octstring3.4.h",
+              "DocumentMoniker": "C:\\Users\\ryfer\\University\\CIC\u002B\u002B\\PR1\\2-\u0439 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\labs3\\lab3.4\\octstring3.4.h",
+              "RelativeDocumentMoniker": "octstring3.4.h",
+              "ToolTip": "C:\\Users\\ryfer\\University\\CIC\u002B\u002B\\PR1\\2-\u0439 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\labs3\\lab3.4\\octstring3.4.h",
+              "RelativeToolTip": "octstring3.4.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-07T01:46:21.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "factory3.4.h",
+              "DocumentMoniker": "C:\\Users\\ryfer\\University\\CIC\u002B\u002B\\PR1\\2-\u0439 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\labs3\\lab3.4\\factory3.4.h",
+              "RelativeDocumentMoniker": "factory3.4.h",
+              "ToolTip": "C:\\Users\\ryfer\\University\\CIC\u002B\u002B\\PR1\\2-\u0439 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\labs3\\lab3.4\\factory3.4.h",
+              "RelativeToolTip": "factory3.4.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-07T01:45:59.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "factory3.4.cpp",
+              "DocumentMoniker": "C:\\Users\\ryfer\\University\\CIC\u002B\u002B\\PR1\\2-\u0439 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\labs3\\lab3.4\\factory3.4.cpp",
+              "RelativeDocumentMoniker": "factory3.4.cpp",
+              "ToolTip": "C:\\Users\\ryfer\\University\\CIC\u002B\u002B\\PR1\\2-\u0439 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\labs3\\lab3.4\\factory3.4.cpp",
+              "RelativeToolTip": "factory3.4.cpp",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-07T01:41:19.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "octstring3.4.cpp",
+              "DocumentMoniker": "C:\\Users\\ryfer\\University\\CIC\u002B\u002B\\PR1\\2-\u0439 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\labs3\\lab3.4\\octstring3.4.cpp",
+              "RelativeDocumentMoniker": "octstring3.4.cpp",
+              "ToolTip": "C:\\Users\\ryfer\\University\\CIC\u002B\u002B\\PR1\\2-\u0439 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\labs3\\lab3.4\\octstring3.4.cpp",
+              "RelativeToolTip": "octstring3.4.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-07T01:40:45.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "symstring3.4.cpp",
+              "DocumentMoniker": "C:\\Users\\ryfer\\University\\CIC\u002B\u002B\\PR1\\2-\u0439 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\labs3\\lab3.4\\symstring3.4.cpp",
+              "RelativeDocumentMoniker": "symstring3.4.cpp",
+              "ToolTip": "C:\\Users\\ryfer\\University\\CIC\u002B\u002B\\PR1\\2-\u0439 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\labs3\\lab3.4\\symstring3.4.cpp",
+              "RelativeToolTip": "symstring3.4.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-07T01:40:27.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "main3.4.cpp",
+              "DocumentMoniker": "C:\\Users\\ryfer\\University\\CIC\u002B\u002B\\PR1\\2-\u0439 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\labs3\\lab3.4\\main3.4.cpp",
+              "RelativeDocumentMoniker": "main3.4.cpp",
+              "ToolTip": "C:\\Users\\ryfer\\University\\CIC\u002B\u002B\\PR1\\2-\u0439 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\labs3\\lab3.4\\main3.4.cpp",
+              "RelativeToolTip": "main3.4.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-07T01:41:26.03Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
